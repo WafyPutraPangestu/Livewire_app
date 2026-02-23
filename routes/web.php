@@ -1,5 +1,6 @@
 <?php
 
+use App\Livewire\Admin\Category\Create;
 use App\Livewire\Admin\Dashboard\Index;
 use App\Livewire\Home;
 use App\Livewire\Login;
@@ -19,4 +20,9 @@ Route::middleware('auth')->group(function () {
 
 Route::middleware('admin')->group(function () {
   Route::get('admin/dashboard', Index::class);
+  Route::get('admin/category/create', Create::class)
+    ->name('admin.category.create');
+  Route::post('admin/category/create', Create::class);
 });
+
+Route::middleware('user')->group(function () {});
