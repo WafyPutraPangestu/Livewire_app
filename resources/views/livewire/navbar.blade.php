@@ -9,13 +9,11 @@
 
         @can('admin')
             <a href="/admin/dashboard" wire:navigate class="...">Dashboard</a>
-            <a href="/admin/category/create" wire:navigate class="...">Category Create</a>
+            <a href="/admin/category/index" wire:navigate class="...">Category Produk</a>
         @endcan
         @auth
-            <a href="/admin/dashboard" wire:navigate class="...">Dashboard</a>
-            <form wire:submit.prevent='logout'>
 
-                <button type="submit" class="cursor-pointer">logout</button>
+            <button type="submit" class="cursor-pointer">logout</button>
             </form>
         @endauth
     </nav>
